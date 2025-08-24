@@ -1,0 +1,38 @@
+html{
+    background-color: skyblue;
+    
+}
+
+h1{
+    color:black;
+    text-align: center;
+    border: 10px solid #0011ff;
+    margin-bottom: 20px;
+}
+
+.box{
+    font-size: 25px;
+    color: oklab(46.125% -0.00007 -0.29989);
+    text-align:center;
+    text-decoration: underline;
+    width: max-content;
+    border: 20px;
+    margin-left: 20px;
+}
+
+span{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: left;
+    text-decoration: wavy;
+    border: 20px;
+    margin-left: 20px;
+
+}
+i{
+    font-size: 30px;
+}
+
+a{
+    font-size: 25px;
+}
